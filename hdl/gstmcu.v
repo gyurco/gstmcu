@@ -199,7 +199,7 @@ wire irom4 = (rom & ias & ~gamecart & A[23:16] == 8'hFA) | (rom & ias & gamecart
 wire irom5 = rom & ias & A[23:18] == { 4'hD, 2'b01 };
 wire irom6 = rom & ias & A[23:18] == { 4'hD, 2'b00 };
 wire romp  = rom & ias & A[23:13] == { 8'hFE, 3'b000 };
-wire romxb = ~(irom0 | irom1 | irom2 | irom3 | irom4 | irom6 | irom6 | romp);
+wire romxb = ~(irom0 | irom1 | irom2 | irom3 | irom4 | irom5 | irom6 | romp);
 
 assign ROM0_N = ~irom0;
 assign ROM1_N = ~irom1;
